@@ -1,0 +1,32 @@
+
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صفحتي البحثية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>أهلاً بكم في صفحتي البحثية</h1>
+<h2>information systems student</h2>
+
+<button onclick="sayHello()">اضغط للترحيب</button>
+<button onclick="changeColor()">غيّر لون الخلفية</button>
+<p id="welcome"></p>
+
+<p>اسم الطالب:محمد محمود عبدالفتاح محمود المنسي.</p>
+
+<p>تحت اشراف/ الدكتوره.:مها زغلول</p>
+<p>سكشن:127</p>
+<script>
+function sayHello() {
+  document.getElementById("welcome").innerText = "أهلاً وسهلاً بك في صفحتي البحثية!";
+}
+
+function changeColor() {
+  document.body.style.backgroundColor = "#ffe9d6";
+}
+</script>
+</body>
+</html>
